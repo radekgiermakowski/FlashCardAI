@@ -1,0 +1,73 @@
+# --------------------------------------
+# OS / Editor
+# --------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --------------------------------------
+# Python
+# --------------------------------------
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+
+# Local env files
+.env
+.env.*
+backend/.env
+
+# Databases / local data
+*.db
+*.sqlite
+*.sqlite3
+flashcards.db
+backend/flashcards.db
+
+# --------------------------------------
+# Node / Frontend build
+# --------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --------------------------------------
+# App artifacts / generated files
+# --------------------------------------
+test_results*.json
+backend/test_results.json
+.run/
+backend/static/images/*
+!backend/static/images/.gitkeep
+
+# --------------------------------------
+# Misc temp files
+# --------------------------------------
+*.tmp
+*.bak
+*.orig
+*.rej

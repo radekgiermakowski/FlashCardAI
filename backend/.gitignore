@@ -1,0 +1,7 @@
+.env
+*.db
+__pycache__/
+*.pyc
+static/images/*
+!static/images/.gitkeep
+.venv/
